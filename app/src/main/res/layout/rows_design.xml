@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/syncRow"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/products"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <TextView
+            android:id="@+id/productName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="Product"
+            android:textColor="@color/text_color"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/unitsPerBale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="0 units/bale"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/quantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <TextView
+            android:id="@+id/numberOfBales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="0 Bales"
+            android:textColor="@color/text_color"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/totalUnits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="0 Total"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <TextView
+            android:id="@+id/pricePerUnit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/tab_style"
+            android:backgroundTint="@color/light_green"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="ksh 00.00"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pricePerBale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="7dp"
+            android:text="Bale: ksh 00.00"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/action"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:foregroundGravity="center_vertical"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sellItems"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="3dp"
+            android:layout_weight="1"
+            android:editable="false"
+            android:text="Sell"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:backgroundTint="@color/green"
+            app:cornerRadius="10dp"
+            app:iconPadding="0dp"
+            app:rippleColor="#8BC34A" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/addItems"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="3dp"
+            android:layout_weight="1"
+            android:text="Add"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:backgroundTint="#FF5722"
+            app:cornerRadius="10dp"
+            app:iconPadding="0dp"
+            app:rippleColor="#FF9800" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/deleteRowBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="3dp"
+            android:layout_weight="1"
+            android:text="Del"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:backgroundTint="#E91E1E"
+            app:cornerRadius="10dp"
+            app:iconPadding="0dp"
+            app:rippleColor="#F44336" />
+
+    </LinearLayout>
+</TableRow>

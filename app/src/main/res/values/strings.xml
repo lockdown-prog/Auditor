@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Auditor</string>
+    <string name="app_desc">Offline Inventory Management</string>
+    <string name="add_product">Add Product</string>
+    <string name="view_stock">View Stock</string>
+    <string name="new_product">New Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="units_per_bale">Units Per Bale</string>
+    <string name="no_of_bale">Number Of Bales</string>
+    <string name="loose_units">Loose Units</string>
+    <string name="cost_per_unit">Cost Per Unit (ksh)   </string>
+    <string name="selling_price_per_unit">Unit Selling Price(ksh)</string>
+    <string name="wholesale_price">Wholesale Price(ksh)     </string>
+    <string name="selling_price_per_bale">Bale Selling Price(ksh)</string>
+    <string name="sold_stock">Sold Stock</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

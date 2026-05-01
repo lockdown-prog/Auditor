@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main">#3F51B5</color>
+    <color name="main2">#E2E2E9</color>
+    <color name="input_text">#FF000000</color>
+    <color name="header_bc">#3F51B5</color>
+    <color name="button_bc">#3F51B5</color>
+    <color name="active_tab">#2563eb</color>
+    <color name="green">#2F8033</color>
+    <color name="yellow">#FF9800</color>
+    <color name="light_green">#89E7B1</color>
+    <color name="light_blue">#84A4E9</color>
+    <color name="red">#E91E32</color>
+    <color name="tab_style">#FFFFFFFF</color>
+    <color name="text_color">#FF000000</color>
+</resources>
